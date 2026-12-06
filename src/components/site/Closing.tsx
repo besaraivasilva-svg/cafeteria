@@ -85,13 +85,34 @@ export function Closing() {
             </a>
           </div>
         </div>
-        <div className="mx-auto flex max-w-6xl flex-col-reverse items-center justify-between gap-4 border-t border-cream/15 px-5 py-6 text-xs text-cream/70 sm:flex-row">
-          <p>© {new Date().getFullYear()} Bruma Café · Feito com grãos e carinho</p>
-          <a href="#inicio" className="group inline-flex items-center gap-2 transition-colors duration-300 ease-brand hover:text-cream">
-            Voltar ao início <ArrowUp className="size-3.5 transition-transform duration-300 ease-brand group-hover:-translate-y-0.5" />
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 border-t border-cream/15 px-5 py-6 text-xs text-cream/70 sm:flex-row sm:items-center sm:justify-between">
+
+          <div className="flex flex-col gap-2">
+            <p>© {new Date().getFullYear()} Bruma Café · Feito com grãos e carinho</p>
+
+            <div className="flex flex-wrap gap-4">
+              <a
+                href="/termos-de-uso"
+                className="transition-colors hover:text-cream"
+              >
+                Termos de Uso
+              </a>
+
+              <a
+                href="/politica-de-privacidade"
+                className="transition-colors hover:text-cream"
+              >
+                Política de Privacidade
+              </a>
+            </div>
+          </div>
+
+          <a
+            href="#inicio"
+            className="group inline-flex items-center gap-2 transition-colors duration-300 ease-brand hover:text-cream"
+          >
+            Voltar ao início
+            <ArrowUp className="size-3.5 transition-transform duration-300 ease-brand group-hover:-translate-y-0.5" />
           </a>
+
         </div>
-      </footer>
-    </section>
-  );
-}
