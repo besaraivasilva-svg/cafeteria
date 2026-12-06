@@ -92,14 +92,14 @@ export function Closing() {
 
             <div className="flex flex-wrap gap-4">
               <a
-                href="/termos-de-uso"
+                href="/terms.tsx"
                 className="transition-colors hover:text-cream"
               >
                 Termos de Uso
               </a>
 
               <a
-                href="/politica-de-privacidade"
+                href="/privacy.tsx"
                 className="transition-colors hover:text-cream"
               >
                 Política de Privacidade
