@@ -115,9 +115,9 @@ export function Closing() {
             <ArrowUp className="size-3.5 transition-transform duration-300 ease-brand group-hover:-translate-y-0.5" />
           </a>
 
+          </div>
         </div>
-      </div>
-    </footer>
-  </section>
+      </footer>
+    </section>
   );
 }
