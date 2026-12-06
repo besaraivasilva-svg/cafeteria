@@ -116,3 +116,8 @@ export function Closing() {
           </a>
 
         </div>
+        </div>
+      </footer>
+    </section>
+  );
+}
